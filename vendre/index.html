@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://terrivolocal.com/vendre/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vendre sur Terrivo">
+<meta property="og:description" content="Publiez vos produits, recevez des commandes payées et remettez-les chez vous. Aucun abonnement.">
+<meta property="og:url" content="https://terrivolocal.com/vendre/">
+<meta property="og:image" content="https://terrivolocal.com/vendre/images/producteur.jpg">
+<title>Vendre sur Terrivo — vendez vos produits locaux en direct en Belgique</title>
+<meta name="description" content="Producteurs en Belgique : publiez vos produits, recevez des commandes payées et remettez-les chez vous. Aucun abonnement, 10 % HTVA uniquement sur vos ventes.">
+<link rel="icon" href="images/logo.png">
+<style>
+  :root{--green:#3E5C34;--green-dark:#2C4225;--leaf:#9CC069;--cream:#F5F5E9;--ink:#22281f;--soft:#e8ead8;--line:rgba(44,66,37,.16)}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  h1,h2,h3,.big{font-family:"Avenir Next",Avenir,"Segoe UI",Roboto,sans-serif;color:var(--green-dark);text-wrap:balance}
+  h1{font-size:clamp(2.1rem,5.4vw,3.5rem);line-height:1.08;margin:0 0 20px;letter-spacing:-.01em}
+  h2{font-size:clamp(1.6rem,3.2vw,2.2rem);line-height:1.2;margin:0 0 14px}
+  h3{font-size:1.08rem;margin:0 0 6px}
+  a{color:var(--green-dark)}
+  :focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;gap:24px;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.2rem;color:var(--green-dark);text-decoration:none;margin-right:auto}
+  .brand img{width:36px;height:36px;border-radius:9px}
+  nav{display:flex;gap:22px}
+  nav a{text-decoration:none;font-weight:600;font-size:.93rem}
+  .btn{display:inline-block;background:var(--green-dark);color:#fff;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:999px;border:2px solid var(--green-dark)}
+  .btn:hover{background:var(--green);border-color:var(--green)}
+  .btn.ghost{background:transparent;color:var(--green-dark)}
+  .btn.ghost:hover{background:var(--soft)}
+  .btn.small{padding:8px 16px;font-size:.9rem}
+  .row{display:flex;flex-wrap:wrap;gap:12px}
+  .hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:40px}
+  .lead{font-size:1.2rem;max-width:34em;margin:0 0 28px}
+  .promise{margin:22px 0 0;font-weight:600;color:var(--green-dark)}
+  .phone{width:100%;max-width:270px;justify-self:center;border:9px solid #1d231b;border-radius:38px;overflow:hidden;box-shadow:0 24px 50px rgba(34,40,31,.18);background:#1d231b}
+  .phone img{display:block;width:100%;border-radius:29px}
+  /* les sillons de la couverture Terrivo */
+  .furrows{height:110px;background:
+      radial-gradient(circle at 50% 100%,transparent 0 14px,var(--green-dark) 15px 27px,transparent 28px 41px,var(--green-dark) 42px 54px,transparent 55px 68px,var(--green-dark) 69px 81px,transparent 82px 95px,var(--green-dark) 96px 108px,transparent 109px)
+      0 100%/230px 110px repeat-x}
+  section{padding:72px 0}
+  section.tint{background:#fff}
+  .intro{max-width:40em;margin:0 0 36px}
+  .benefits{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;margin:0;padding:0;list-style:none}
+  .benefits li{border-top:1px solid var(--line);padding:20px 0}
+  .benefits p,.steps p{margin:0}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 36px;padding:0;margin:0;list-style:none;counter-reset:s}
+  .steps li{counter-increment:s}
+  .steps li::before{content:counter(s);display:flex;width:44px;height:44px;border-radius:50%;background:var(--green-dark);color:#fff;font-weight:700;align-items:center;justify-content:center;margin-bottom:12px}
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px}
+  figcaption{text-align:center;max-width:22em;font-size:.95rem}
+  .note{font-size:.85rem;opacity:.75;margin:22px 0 0;text-align:center}
+  .photos img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+  .photos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-bottom:56px}
+  .fees{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .big{font-size:clamp(3.4rem,9vw,6rem);line-height:1;font-weight:700;margin:6px 0 4px}
+  .ticket{background:#fff;border-radius:18px;padding:28px;border:1px solid var(--line);font-variant-numeric:tabular-nums}
+  .ticket table{width:100%;border-collapse:collapse}
+  .ticket td{padding:9px 0;border-bottom:1px dashed var(--line)}
+  .ticket td:last-child{text-align:right;white-space:nowrap}
+  .ticket tr.total td{border:0;font-weight:700;font-size:1.25rem;color:var(--green-dark);padding-top:16px}
+  ul.ticks{padding:0;margin:20px 0;list-style:none}
+  ul.ticks li{padding:5px 0 5px 28px;position:relative}
+  ul.ticks li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .panel{background:var(--cream);border-radius:18px;padding:28px}
+  details{border-top:1px solid var(--line);padding:16px 0}
+  details:last-of-type{border-bottom:1px solid var(--line)}
+  summary{cursor:pointer;font-weight:700;color:var(--green-dark);font-size:1.05rem}
+  details p{margin:10px 0 0;max-width:48em}
+  .cta{background:var(--green-dark);color:#fff;text-align:center}
+  .cta h2{color:#fff}
+  .cta .row{justify-content:center;margin-top:24px}
+  .cta .btn{background:#fff;color:var(--green-dark);border-color:#fff}
+  .cta a.mail{color:#fff}
+  footer{padding:28px 0;font-size:.9rem;opacity:.75}
+  @media (max-width:820px){
+    nav{display:none}
+    .hero,.fees,.two{grid-template-columns:1fr}
+    .benefits,.shots,.photos{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    section{padding:52px 0}
+  }
+  @media (max-width:520px){.steps{grid-template-columns:1fr}header .btn{display:none}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="brand" href="/"><img src="images/logo.png" alt="">Terrivo</a>
+  <nav aria-label="Sur cette page">
+    <a href="#avantages">Avantages</a>
+    <a href="#etapes">Comment rejoindre</a>
+    <a href="#frais">Frais</a>
+    <a href="#faq">Questions</a>
+  </nav>
+  <a class="btn small" href="#rejoindre">Rejoindre Terrivo</a>
+</div></header>
+
+<div class="wrap hero">
+  <div>
+    <h1>Vendez vos produits aux habitants de votre région</h1>
+    <p class="lead">Publiez ce que vous avez à vendre, recevez des commandes déjà payées, remettez-les à la ferme. Vous fixez vos prix, vous gardez la main.</p>
+    <div class="row">
+      <a class="btn" href="#rejoindre">Créer mon compte</a>
+      <a class="btn ghost" href="#etapes">Voir comment ça marche</a>
+    </div>
+    <p class="promise">Pas d'inscription payante, pas d'abonnement. 10 % HTVA, seulement quand vous vendez.</p>
+  </div>
+  <div class="phone"><img src="images/ferme.jpg" alt="Écran « Ma ferme » de l'application Terrivo : liste des produits avec prix et stock"></div>
+</div>
+<div class="furrows" aria-hidden="true"></div>
+
+<section id="avantages" class="tint"><div class="wrap">
+  <h2>Ce que Terrivo fait pour votre exploitation</h2>
+  <p class="intro">Un point de vente de plus, ouvert jour et nuit, sans boutique à tenir.</p>
+  <ul class="benefits">
+    <li><h3>Être visible</h3><p>Votre ferme et vos produits apparaissent sur la carte et dans la recherche de Terrivo.</p></li>
+    <li><h3>Toucher des voisins qui ne vous connaissent pas</h3><p>Les acheteurs cherchent par distance : ils découvrent ce qui se produit près de chez eux.</p></li>
+    <li><h3>Publier en quelques gestes</h3><p>Nom, prix, stock, photo : vos disponibilités se mettent à jour depuis votre téléphone.</p></li>
+    <li><h3>Recevoir des commandes payées</h3><p>L'acheteur paie au moment de commander, et vous êtes prévenu.</p></li>
+    <li><h3>Garder le lien avec vos clients</h3><p>Une messagerie pour convenir du moment du retrait et répondre aux questions.</p></li>
+    <li><h3>Un paiement sécurisé</h3><p>Carte, Bancontact ou Apple Pay, traités par Stripe. L'argent arrive sur votre compte bancaire.</p></li>
+    <li><h3>Décider de tout</h3><p>Vos produits, vos prix, vos quantités. Vous changez ou retirez ce que vous voulez.</p></li>
+    <li><h3>Suivre vos ventes</h3><p>Ventes du mois, relevé et factures de commission réunis dans votre profil, avec la prochaine mise à jour.</p></li>
+  </ul>
+</div></section>
+
+<section id="etapes"><div class="wrap">
+  <h2>De l'inscription à la première vente</h2>
+  <p class="intro">Tout se fait dans l'application. Prévoyez votre pièce d'identité et votre numéro de compte pour l'étape des paiements.</p>
+  <ol class="steps">
+    <li><h3>Créez votre compte</h3><p>Téléchargez Terrivo et choisissez « Producteur ».</p></li>
+    <li><h3>Présentez votre ferme</h3><p>Nom, adresse, activité, et votre statut : professionnel ou particulier.</p></li>
+    <li><h3>Activez les paiements</h3><p>Stripe vérifie votre identité et enregistre le compte sur lequel vous serez payé.</p></li>
+    <li><h3>Ajoutez vos produits</h3><p>Prix, stock, photo, ingrédients et allergènes quand il le faut.</p></li>
+    <li><h3>Recevez vos commandes</h3><p>Chaque commande payée apparaît dans l'onglet « Commandes ».</p></li>
+    <li><h3>Préparez et remettez</h3><p>Le client vient chercher sa commande et vous donne son code de retrait. Vous le saisissez, c'est remis.</p></li>
+  </ol>
+</div></section>
+
+<section class="tint"><div class="wrap">
+  <h2>L'application, côté producteur</h2>
+  <p class="intro">Trois écrans que vous utiliserez chaque semaine.</p>
+  <div class="shots">
+    <figure><div class="phone"><img src="images/ferme.jpg" alt="Liste des produits de la ferme"></div><figcaption><strong>Ma ferme.</strong> Vos produits, leurs prix et ce qu'il reste en stock.</figcaption></figure>
+    <figure><div class="phone"><img src="images/commandes.jpg" alt="Liste des commandes reçues"></div><figcaption><strong>Commandes.</strong> Qui a commandé quoi, et un bouton pour écrire à l'acheteur.</figcaption></figure>
+    <figure><div class="phone"><img src="images/profil.jpg" alt="Profil producteur avec les ventes du mois"></div><figcaption><strong>Profil.</strong> Vos ventes du mois, votre relevé et vos factures.</figcaption></figure>
+  </div>
+  <p class="note">Captures de la prochaine version de l'application, avec un compte de test. Le relevé de ventes, les factures et les champs ingrédients et allergènes arrivent avec cette mise à jour.</p>
+</div></section>
+
+<div class="wrap" style="padding-top:56px">
+  <div class="photos">
+    <img src="images/producteur.jpg" width="800" height="600" loading="lazy" alt="Un producteur porte des cagettes au milieu de ses cultures">
+    <img src="images/caisse.jpg" width="800" height="600" loading="lazy" alt="Une caisse de poivrons et de jeunes oignons frais">
+    <img src="images/remise.jpg" width="800" height="600" loading="lazy" alt="Un sac de légumes passe des mains du vendeur à celles du client">
+  </div>
+</div>
+
+<section id="frais" style="padding-top:16px"><div class="wrap fees">
+  <div>
+    <h2>Pas d'abonnement&nbsp;: la commission porte sur vos ventes</h2>
+    <p class="big">10 %</p>
+    <p><strong>hors TVA</strong>, sur chaque vente réalisée via Terrivo. La TVA de 21 % s'ajoute à la commission, soit 12,1 % retenus au total.</p>
+    <ul class="ticks">
+      <li>Aucun frais d'inscription</li>
+      <li>Aucun abonnement obligatoire</li>
+      <li>Aucun abonnement Premium, aujourd'hui comme demain</li>
+      <li>Frais de paiement compris dans la commission</li>
+    </ul>
+  </div>
+  <div class="ticket">
+    <h3>Exemple : une commande de 20 €</h3>
+    <table>
+      <tr><td>Vente, au prix que vous avez fixé</td><td>20,00 €</td></tr>
+      <tr><td>Commission Terrivo (10 %)</td><td>− 2,00 €</td></tr>
+      <tr><td>TVA sur la commission (21 %)</td><td>− 0,42 €</td></tr>
+      <tr class="total"><td>Pour vous</td><td>17,58 €</td></tr>
+    </table>
+    <p style="margin:14px 0 0;font-size:.92rem">La commission est retenue sur le paiement : vous n'avez rien à virer. Si une commande est remboursée, la commission correspondante vous est rendue. L'acheteur ne paie aucun frais en plus de votre prix.</p>
+  </div>
+</div></section>
+
+<section class="tint"><div class="wrap">
+  <h2>Des profils vérifiés</h2>
+  <p class="intro">Le badge « Producteur vérifié » rassure vos futurs clients. Voici précisément ce qu'il signifie.</p>
+  <div class="two">
+    <div class="panel"><h3>Producteur professionnel</h3><p>Vous vous déclarez professionnel et activez les paiements. Stripe contrôle alors l'identité et le compte bancaire. Le badge apparaît sur vos produits.</p></div>
+    <div class="panel"><h3>Producteur particulier</h3><p>Vous faites vérifier votre identité par Stripe Identity. Votre adresse n'est communiquée à l'acheteur qu'après son paiement.</p></div>
+  </div>
+  <p style="margin:22px 0 0">Ce badge porte sur la personne. Il ne garantit ni la qualité d'un produit, ni une certification biologique.</p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>Vos questions</h2>
+  <details open><summary>Qui peut vendre sur Terrivo ?</summary>
+    <p>Les producteurs établis en Belgique, professionnels ou particuliers majeurs. La vente de boissons alcoolisées n'est pas proposée pour le moment.</p></details>
+  <details><summary>Faut-il une entreprise et un numéro BCE ?</summary>
+    <p>Pas pour une vente occasionnelle à titre privé, par exemple le surplus de votre potager. Dès que vos ventes sont régulières et destinées à vous procurer un revenu, vous êtes un professionnel et devez être inscrit à la Banque-Carrefour des Entreprises. Certaines denrées demandent aussi une démarche auprès de l'AFSCA. La loi impose par ailleurs aux plateformes de déclarer certaines ventes au fisc (directive DAC7).</p></details>
+  <details><summary>Comment les paiements sont-ils effectués ?</summary>
+    <p>L'acheteur paie dans l'application, au moment de commander. La somme, commission déduite, est portée à votre compte Stripe, puis versée sur votre compte bancaire selon les délais de Stripe.</p></details>
+  <details><summary>Comment gérer les commandes ?</summary>
+    <p>Elles arrivent dans l'onglet « Commandes ». Vous convenez du retrait par la messagerie, préparez les produits et saisissez le code que le client vous présente. Si vous ne pouvez pas honorer une commande, vous pouvez la rembourser. Terrivo ne propose pas de livraison.</p></details>
+  <details><summary>Qui fixe les prix ?</summary>
+    <p>Vous seul. Les prix sont indiqués en euros, toutes taxes comprises, et la TVA sur vos produits reste sous votre responsabilité.</p></details>
+  <details><summary>Comment fonctionne la commission ?</summary>
+    <p>10 % hors TVA sur chaque commande payée, retenus automatiquement. Une facture récapitulative vous est établie chaque mois.</p></details>
+  <details><summary>Puis-je modifier ou retirer mes produits à tout moment ?</summary>
+    <p>Oui : prix, stock, photo et description. Un produit déjà commandé reste dans l'historique ; pour l'arrêter, mettez son stock à zéro. Les commandes déjà payées restent à honorer.</p></details>
+  <details><summary>Puis-je afficher mes produits comme « bio » ?</summary>
+    <p>Uniquement si vous êtes certifié par un organisme de contrôle agréé, comme l'exige la réglementation européenne. Vendre à la ferme ou en ligne ne dispense pas de la certification. Terrivo peut vous demander votre certificat.</p></details>
+  <details><summary>Les clients peuvent-ils se rétracter ?</summary>
+    <p>Si vous êtes un professionnel, l'acheteur dispose de 14 jours pour les produits de longue conservation, comme le miel ou la confiture. Les produits périssables ne sont pas concernés.</p></details>
+</div></section>
+
+<section id="rejoindre" class="cta"><div class="wrap">
+  <h2>Prêt à proposer vos produits ?</h2>
+  <p>Installez l'application, choisissez « Producteur » et créez votre ferme.</p>
+  <div class="row">
+    <a class="btn" href="https://apps.apple.com/be/app/terrivo/id6816142890">Créer mon compte sur iPhone</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.terrivo.terrivo">Créer mon compte sur Android</a>
+  </div>
+  <p style="margin:26px 0 0">Une question avant de vous lancer ? <a class="mail" href="mailto:contact@terrivolocal.com">contact@terrivolocal.com</a></p>
+</div></section>
+
+<footer><div class="wrap">© 2026 Terrivo Group SRL — Avenue du Globe 45, boîte 44, 1190 Forest · <a href="/cgu/">CGU</a> · <a href="/cgv/">CGV</a> · <a href="/confidentialite/">Confidentialité</a> · <a href="/mentions-legales/">Mentions légales</a></div></footer>
+
+</body>
+</html>
