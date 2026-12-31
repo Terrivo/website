@@ -197,9 +197,11 @@
       <div class="danger-zone">
         <h2>Supprimer mon compte</h2>
         <p>
-          Cette action est immédiate et définitive : votre profil, vos
-          commandes, vos messages et (si vous êtes producteur) votre ferme
-          et vos produits seront supprimés. Voir notre
+          Cette action est immédiate et définitive : votre profil, vos messages et vos photos seront
+          effacés. Si vous êtes producteur, votre ferme et vos produits ne seront plus visibles. Les commandes
+          payées et les documents comptables sont conservés 7 ans (obligation légale) ; les étoiles de vos avis
+          restent, sans texte ni photo. La suppression est impossible tant qu'une commande ou un litige est en
+          cours. Voir notre
           <a href="/confidentialite/">politique de confidentialité</a>.
         </p>
         <button class="danger" id="delete-button" type="button">Supprimer mon compte</button>
@@ -208,14 +210,14 @@
 
     <!-- Confirmation step before deleting -->
     <div class="card" id="confirm-view" hidden>
-      <p><strong>Es-tu sûr(e) ?</strong> Cette action ne peut pas être annulée.</p>
+      <p><strong>Êtes-vous sûr(e) ?</strong> Cette action ne peut pas être annulée.</p>
       <button class="danger" id="confirm-delete-button" type="button">Oui, supprimer définitivement mon compte</button>
       <button class="secondary" id="cancel-delete-button" type="button">Annuler</button>
     </div>
 
     <!-- Deletion done -->
     <div class="card" id="done-view" hidden>
-      <div class="info">Ton compte et tes données ont été supprimés. Merci d'avoir utilisé Terrivo.</div>
+      <div class="info">Votre compte a été supprimé. Merci d'avoir utilisé Terrivo.</div>
       <a href="/"><button type="button">Retour à l'accueil</button></a>
     </div>
   </main>
@@ -307,13 +309,16 @@
             apikey: SUPABASE_ANON_KEY,
           },
         });
+        if (res.status === 409) throw new Error("open orders");
         if (!res.ok) throw new Error("delete failed");
         await client.auth.signOut();
         showView(doneView);
       } catch (err) {
         btn.disabled = false;
         btn.textContent = "Oui, supprimer définitivement mon compte";
-        alert("La suppression a échoué. Réessaie ou contacte contact@terrivolocal.com.");
+        alert(err.message === "open orders"
+          ? "Suppression impossible : une commande ou un litige est en cours. Terminez-les, puis recommencez."
+          : "La suppression a échoué. Réessayez ou contactez contact@terrivolocal.com.");
       }
     });
 

@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conditions générales de vente — Terrivo</title>
+<meta name="description" content="Conditions générales de vente des commandes passées via Terrivo.">
+<link rel="icon" href="/logo.png">
+<style>
+  :root {
+    --green: #3E5C34;
+    --green-dark: #2C4225;
+    --cream: #F5F5E9;
+    --ink: #22281f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  a { color: var(--green-dark); }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 28px 24px 0;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--green-dark);
+    text-decoration: none;
+  }
+  .brand img { width: 40px; height: 40px; border-radius: 10px; }
+  nav a {
+    color: var(--green-dark);
+    text-decoration: none;
+    font-size: 0.95rem;
+    margin-left: 24px;
+    font-weight: 600;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+  h1 {
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    color: var(--green-dark);
+    margin: 0 0 8px;
+    text-wrap: balance;
+  }
+  .updated { opacity: 0.65; font-size: 0.9rem; margin: 0 0 40px; }
+  h2 {
+    font-size: 1.25rem;
+    color: var(--green-dark);
+    margin: 40px 0 12px;
+  }
+  p { margin: 0 0 14px; }
+  .card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    margin: 0 0 16px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    font-size: 0.92rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    vertical-align: top;
+  }
+  th { background: var(--green); color: white; font-weight: 600; }
+  tr:last-child td { border-bottom: none; }
+  .table-wrap { overflow-x: auto; margin: 0 0 16px; border-radius: 16px; }
+  footer {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px;
+    border-top: 1px solid rgba(0,0,0,0.08);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    color: rgba(0,0,0,0.6);
+  }
+  footer a { text-decoration: none; }
+  .footer-links a { margin-right: 18px; }
+</style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">
+      <img src="/logo.png" alt="Terrivo">
+      Terrivo
+    </a>
+    <nav>
+      <a href="/#comment-ca-marche">Comment ça marche</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/compte/">Mon compte</a>
+      <a href="mailto:contact@terrivolocal.com">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+<h1>Conditions générales de vente</h1>
+<p class="updated">Version du 14 novembre 2026, applicable jusqu'au 15 janvier 2027 inclus. <a href="/cgv/">Voir la version à venir</a>.</p>
+<h2>1. Rôle de Terrivo</h2>
+<p>Terrivo (voir CGU pour l'identification complète) est un intermédiaire
+technique qui met en relation Producteurs et Acheteurs. <strong>Le contrat de
+vente est conclu directement entre le Producteur et l'Acheteur</strong> ;
+Terrivo n'est ni vendeur, ni acheteur, ni transporteur des produits.</p>
+<p>Terrivo fournit :
+- l'infrastructure de mise en relation et de commande ;
+- le traitement des paiements via Stripe Connect, avec reversement au
+  Producteur déduction faite de la commission de la plateforme ;
+- un support à la résolution de litiges entre les parties (voir
+  section 8).</p>
+<p><strong>Qualité du Producteur.</strong> La fiche de chaque ferme indique si le
+Producteur est un <strong>professionnel</strong> ou un <strong>particulier</strong>. Lorsque
+le Producteur est un professionnel, la vente est soumise aux règles de
+protection des consommateurs (information précontractuelle, garantie légale de
+conformité, etc.). Lorsqu'il s'agit d'un particulier qui ne vend pas à titre
+professionnel, <strong>ces règles ne s'appliquent pas à ce contrat de vente</strong> ;
+l'Acheteur reste protégé, dans ses rapports avec Terrivo, pour les services
+fournis par Terrivo (mise en relation, paiement, procédure de litige). Quel que
+soit le Producteur, la procédure de la section 8 s'applique.</p>
+<h2>2. Commande</h2>
+<ul>
+<li>Une commande porte sur les produits d'un seul Producteur à la fois.</li>
+<li>Le prix affiché au moment de la commande fait foi ; il est calculé
+  côté serveur à partir des prix actuels du Producteur, jamais du prix
+  affiché côté client au moment de l'ajout au panier.</li>
+<li>Le stock est vérifié au moment de la commande. En cas de rupture entre
+  la mise au panier et la validation, la quantité disponible prévaut.</li>
+<li>Le montant minimum d'une commande est de 5,00 €. En dessous, les frais
+  de paiement dépasseraient la valeur de la commande : l'Application ne
+  permet pas de la valider.</li>
+<li>Un Acheteur ne peut pas avoir plus de trois (3) commandes en attente de
+  paiement en même temps.</li>
+<li>La commande est considérée comme conclue au moment de la confirmation
+  du paiement.</li>
+</ul>
+<h2>3. Prix, commission et facturation</h2>
+<p><strong>3.1 Prix.</strong> Les prix affichés sont fixés librement par chaque Producteur et
+incluent, le cas échéant, la TVA applicable sur le produit vendu, dont le Producteur est
+seul responsable du calcul et du reversement. Le prix payé par l'Acheteur n'est pas majoré
+par Terrivo.</p>
+<p><strong>3.2 Commission.</strong> Terrivo perçoit, pour chaque commande payée, une commission de
+<strong>10% hors TVA</strong> du prix de vente, à charge du Producteur. Ce taux peut varier selon le
+pays d'établissement du Producteur. La commission, majorée de la TVA applicable (3.3), est
+<strong>retenue à la source</strong> par Terrivo sur chaque paiement, au moment où Stripe Connect reverse
+le solde net au Producteur : le Producteur n'a aucun paiement séparé à effectuer.</p>
+<p><strong>3.3 TVA sur la commission.</strong></p>
+<ul>
+<li><strong>Producteur établi en Belgique</strong>, qu'il soit professionnel ou particulier : TVA belge à
+    <strong>21%</strong> ajoutée à la commission (soit 12,1% au total prélevés sur la vente). Un Producteur
+    assujetti peut récupérer cette TVA via sa propre déclaration ; un Producteur non assujetti
+    (particulier, régime de la franchise) la supporte comme un coût.</li>
+<li><strong>Producteur établi dans un autre État membre de l'Union européenne</strong>, disposant d'un numéro
+    de TVA intracommunautaire valide et vérifié : <strong>autoliquidation</strong> — Terrivo ne facture aucune
+    TVA belge, le Producteur déclare et acquitte lui-même la TVA due dans son pays
+    (article 44 de la directive 2006/112/CE).</li>
+<li><strong>Tout autre cas</strong> (Producteur hors Union européenne, ou établi dans un autre État membre
+    sans numéro de TVA intracommunautaire vérifié) n'est pas pris en charge automatiquement.
+    Terrivo se réserve de ne pas activer la vente tant que le régime applicable n'a pas été validé.</li>
+</ul>
+<p><strong>3.4 Facture mensuelle récapitulative.</strong> Au début de chaque mois civil, Terrivo émet
+<strong>une facture par Producteur</strong> pour l'ensemble des commandes du mois précédent. Elle détaille,
+pour chaque commande : la date de commande, la date de retrait, la référence de la commande, le montant
+de la vente, la commission hors TVA et la TVA. Elle indique que la commission a déjà été prélevée à la
+source : <strong>elle est émise comme acquittée et aucun paiement n'est à effectuer</strong>. Les commandes
+d'un même mois peuvent être réparties sur plusieurs factures lorsque des taux ou régimes de TVA
+différents s'appliquent.</p>
+<p><strong>3.5 Remboursements.</strong> Si une commande est remboursée à l'Acheteur, la commission
+correspondante est restituée au Producteur (voir section 8). Si la commande n'a pas encore été
+facturée, elle est exclue de la facture ; si elle l'a été, une <strong>note de crédit</strong> est émise
+dans la facturation du mois suivant.</p>
+<p><strong>3.6 Facturation électronique.</strong> Le Producteur accepte expressément de recevoir ses factures
+et notes de crédit <strong>sous forme électronique</strong>. Un Producteur professionnel belge assujetti à la TVA
+les reçoit par le réseau Peppol lorsqu'il y est enregistré ; dans les autres cas, elles lui sont envoyées
+par e-mail et mises à sa disposition dans l'Application. Terrivo conserve les factures aussi longtemps
+que l'exigent ses obligations légales, y compris après la suppression du compte du Producteur.</p>
+<p><strong>3.7 Données de facturation.</strong> Le Producteur fournit et tient à jour des informations exactes :
+statut (professionnel ou particulier), nom légal, adresse et, s'il est professionnel, numéro d'entreprise
+(BCE), numéro de TVA et régime de TVA. Les factures sont établies sur la base de ces informations. Le
+Producteur est seul responsable de leur exactitude ainsi que de ses obligations fiscales, sociales et
+réglementaires, notamment celles qui s'attachent à l'exercice d'une activité habituelle de vente.
+Terrivo ne donne aucun conseil fiscal ou juridique.</p>
+<p><strong>3.8 Déclaration aux autorités fiscales (DAC7).</strong> Conformément à la directive (UE) 2021/514,
+Terrivo est tenue de collecter certaines informations sur les vendeurs qui utilisent la plateforme
+(identité, adresse, identifiant fiscal et, pour les particuliers, date de naissance, ainsi que le nombre de
+transactions et les montants perçus) et de les transmettre à l'administration fiscale. Le Producteur
+accepte cette collecte et cette transmission. À défaut d'informations complètes après relance, Terrivo
+peut suspendre la mise en ligne de la ferme.</p>
+<p><strong>3.9 Contestation d'une facture.</strong> Le Producteur qui estime une facture erronée la signale
+à <a href="mailto:contact@terrivolocal.com">contact@terrivolocal.com</a> dans un délai de trente (30) jours à
+compter de sa réception. Terrivo corrige par note de crédit et nouvelle facture. Ce délai ne prive pas
+le Producteur des droits que la loi lui reconnaît.</p>
+<h2>4. Paiement</h2>
+<ul>
+<li>Le paiement est exigible au moment de la commande et traité par Stripe,
+  prestataire de services de paiement agréé. <strong>Terrivo ne stocke jamais
+  vos données de carte bancaire.</strong> Les moyens de paiement proposés sont
+  ceux affichés dans l'Application au moment de la commande (carte bancaire,
+  Bancontact, Apple Pay, Google Pay, selon l'appareil et la disponibilité).</li>
+<li>Si le paiement échoue ou est refusé, la commande n'est pas conclue et
+  aucun montant n'est prélevé définitivement.</li>
+<li>Les sommes dues au Producteur lui sont versées par Stripe, déduction faite
+  de la commission ; les délais de versement dépendent de Stripe et de la
+  vérification du compte du Producteur.</li>
+<li>Une commande dont le paiement n'est pas finalisé dans un délai de
+  30 minutes est automatiquement annulée et le stock est restitué.</li>
+</ul>
+<h2>5. Retrait des commandes</h2>
+<p><strong>5.1 Mode de remise.</strong> Les commandes sont retirées par l'Acheteur auprès
+du Producteur, à l'adresse du Producteur. Lorsque le Producteur est un professionnel,
+cette adresse figure sur la fiche de la ferme ; lorsqu'il s'agit d'un
+particulier, la fiche n'indique qu'une zone approximative et l'adresse
+exacte est communiquée à l'Acheteur dans l'Application une fois la commande
+payée. Aucune
+livraison n'est proposée à ce jour. <strong>Terrivo n'est pas transporteur</strong> et
+n'intervient pas dans la remise matérielle des produits.</p>
+<p><strong>5.2 Créneau de retrait.</strong> Après le paiement, l'Acheteur peut proposer
+dans l'Application une date et une heure de retrait, dans un délai de
+sept (7) jours. Le Producteur valide ce créneau ou en propose un autre,
+que l'Acheteur peut à son tour valider. Les Parties peuvent également
+s'accorder par la messagerie intégrée. Les produits étant frais, les
+Parties s'engagent à convenir d'un retrait aussi rapproché que possible.</p>
+<p><strong>5.3 Code de retrait.</strong> Un code personnel à quatre chiffres est affiché à
+l'Acheteur dans l'Application dès le paiement. L'Acheteur le communique au
+Producteur lors de la remise ; la saisie de ce code par le Producteur vaut
+confirmation du retrait. L'Acheteur peut également confirmer lui-même le
+retrait dans l'Application. L'Acheteur ne communique ce code qu'au moment
+de la remise effective de la commande.</p>
+<p><strong>5.4 Validation automatique.</strong> À défaut de confirmation, la commande est
+réputée retirée vingt-quatre (24) heures après l'heure de retrait convenue
+ou, à défaut de créneau convenu, vingt-quatre (24) heures après le
+paiement. Une commande que l'Acheteur n'a pas retirée sans motif légitime
+reste acquise au Producteur, qui a réservé et tenu les produits à sa
+disposition, sauf geste commercial de ce dernier.</p>
+<p><strong>5.5 Commande non honorée par le Producteur.</strong> Si le Producteur ne
+peut pas remettre une commande payée (rupture, indisponibilité, fermeture),
+il en informe l'Acheteur sans délai. La commande est alors annulée et
+l'Acheteur est remboursé intégralement, commission comprise (voir 8.4). Un
+Producteur qui annule ou n'honore pas de façon répétée des commandes payées
+s'expose aux mesures prévues par les CGU (section 7).</p>
+<h2>6. Nature des produits</h2>
+<p>Les produits proposés sur Terrivo sont des denrées fraîches issues de
+l'agriculture, de l'horticulture, de l'élevage ou de l'apiculture,
+cultivées ou produites de manière naturelle par des Producteurs
+indépendants. Elles ne sont ni calibrées ni standardisées comme des
+produits industriels : des variations normales de forme, de taille, de
+couleur, de maturité et d'aspect (par exemple de légères marques, taches,
+irrégularités ou traces superficielles sur la peau d'un fruit ou d'un
+légume) sont inhérentes à leur nature.</p>
+<p>Ces variations ne constituent pas, en tant que telles, un défaut de
+conformité et ne peuvent justifier une réclamation ou un remboursement,
+dès lors que le produit est sain, propre à la consommation et conforme à
+sa description (nature, variété, quantité ou poids).</p>
+<p>Cette stipulation ne porte pas atteinte aux droits dont l'Acheteur
+consommateur dispose impérativement en vertu de la loi, notamment en cas
+de produit avarié, impropre à la consommation, non conforme à sa
+description ou ne respectant pas les règles d'hygiène et de sécurité
+alimentaire applicables.</p>
+<h2>7. Droit de rétractation</h2>
+<p>Conformément à l'article VI.53, 4° et 5° du Code de droit économique
+belge (transposant l'article 16 de la directive 2011/83/UE), <strong>le droit
+de rétractation ne s'applique pas</strong> aux biens susceptibles de se
+détériorer ou de se périmer rapidement (denrées alimentaires fraîches),
+ni aux biens descellés après livraison qui ne peuvent être renvoyés pour
+des raisons d'hygiène ou de protection de la santé. La majorité des
+produits vendus sur Terrivo relève de cette exception.</p>
+<h2>8. Réclamations et litiges</h2>
+<p><strong>8.1 Signalement.</strong> En cas de problème sur une commande (produit avarié,
+non conforme à sa description, quantité manquante, etc.), l'Acheteur le
+signale depuis l'Application, avec un motif, jusqu'à vingt-quatre (24)
+heures après le retrait de la commande (ou après sa validation
+automatique). Ce délai encadre la procédure amiable proposée par
+l'Application ; il ne prive pas l'Acheteur consommateur des droits qu'il
+tient de la loi, notamment de la garantie légale de conformité.</p>
+<p><strong>8.2 Réponse du Producteur.</strong> Le Producteur est notifié. Il peut
+rembourser intégralement l'Acheteur via la plateforme, ou refuser le
+remboursement en indiquant ses raisons (par exemple après clarification).
+Si le Producteur ne répond pas dans un délai de quarante-huit (48) heures,
+le signalement est transmis automatiquement à Terrivo, qui l'examine comme
+une contestation (voir 8.3).</p>
+<p><strong>8.3 Contestation auprès de Terrivo.</strong> Si le Producteur refuse le
+remboursement, l'Acheteur peut contester cette décision auprès de Terrivo
+depuis l'Application, dans un délai de vingt-quatre (24) heures suivant la
+réponse du Producteur. Terrivo examine le dossier au vu des éléments
+fournis par les Parties, notamment leurs échanges dans la messagerie, et
+rend une décision dans un délai indicatif de quarante-huit (48) heures.
+Terrivo peut ordonner à titre exceptionnel le remboursement de l'Acheteur,
+le montant correspondant étant alors repris au Producteur. Cette décision
+est définitive dans le cadre de l'Application.</p>
+<p><strong>8.4 Remboursement.</strong> Le remboursement est traité intégralement via
+Stripe et restitue à l'Acheteur le montant payé ; la commission perçue par
+Terrivo sur la transaction remboursée est également reversée. Selon la
+banque de l'Acheteur, il peut s'écouler jusqu'à dix (10) jours ouvrés
+avant que le remboursement n'apparaisse sur son relevé.</p>
+<p><strong>8.5 Recours légaux.</strong> Le recours à la procédure ci-dessus ne prive pas
+l'Acheteur consommateur de la possibilité de saisir le Service de
+Médiation pour le Consommateur (mediationconsommateur.be) ou les
+juridictions compétentes.</p>
+<h2>9. Avis</h2>
+<p>Un Acheteur ne peut laisser un avis qu'après avoir retiré une commande
+passée auprès du Producteur concerné (retrait validé par le code du
+Producteur, validation automatique, ou au moins vingt-quatre (24) heures
+après le paiement lorsque l'Acheteur a lui-même confirmé le retrait). Les
+avis n'affichent pas l'identité de leur auteur. Les avis sont modérés
+a posteriori en cas de signalement ; les avis manifestement frauduleux,
+diffamatoires ou sans rapport avec la transaction peuvent être retirés.</p>
+<h2>10. Responsabilité relative aux produits</h2>
+<p>Le Producteur est seul responsable :
+- de la sécurité et de la salubrité de ses produits ;
+- du respect des réglementations applicables à la vente de denrées
+  alimentaires (enregistrement AFSCA le cas échéant, étiquetage,
+  allergènes) ;
+- de l'exactitude de toute mention (« bio », origine, etc.).</p>
+<p>Les informations sur les ingrédients, les allergènes et la conservation
+proviennent du Producteur. L'Acheteur qui est allergique ou suit un régime
+particulier est invité à les vérifier auprès du Producteur (messagerie ou
+au moment du retrait) avant de prendre possession de la commande.</p>
+<p>Terrivo n'effectue aucun contrôle physique des produits vendus et ne
+saurait être tenue responsable d'un dommage résultant de leur
+consommation, sans préjudice de tout recours de l'Acheteur contre le
+Producteur.</p>
+<p>La responsabilité de Terrivo à l'égard des Acheteurs et des Producteurs est
+encadrée par la section 12 des <a href="/cgu/">CGU</a>, dans les limites permises
+par la loi.</p>
+<h2>11. Droit applicable</h2>
+<p>Voir CGU, section 15.</p>
+<h2>12. Contact</h2>
+<p>Terrivo Group SRL — Avenue du Globe 45, boîte 44, 1190 Forest, Belgique —
+<a href="mailto:contact@terrivolocal.com">contact@terrivolocal.com</a>.</p>
+</main>
+
+  <footer>
+    <div>&copy; 2026 Terrivo Group SRL — Avenue du Globe 45, boîte 44, 1190 Forest, Belgique</div>
+    <div class="footer-links">
+      <a href="/cgu/">CGU</a>
+      <a href="/cgv/">CGV</a>
+      <a href="/confidentialite/">Confidentialité</a>
+      <a href="/mentions-legales/">Mentions légales</a>
+      <a href="/faq/">FAQ</a>
+      <a href="mailto:contact@terrivolocal.com">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
